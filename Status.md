@@ -47,8 +47,8 @@
 - [x] Basic Auth Bagian 1 (23-11-2026)
 - [x] Basic Auth Bagian 2 (23-11-2026)
 - [x] Basic Auth Bagian 3 (23-11-2026)
-- [ ] Hashing Bagian 1
-- [ ] Hashing Bagian 2
+- [x] Hashing Bagian 1 (27-11-2026)
+- [x] Hashing Bagian 2 (27-11-2026)
 - [ ] Farmasi Management Stock Prepare
 - [ ] Farmasi Management Stock getObat
 - [ ] Farmasi Management Stock getObatById
